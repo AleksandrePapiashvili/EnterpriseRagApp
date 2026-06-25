@@ -1,6 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using Domain.Enums;
+﻿using Domain.Enums;
 using DbVector = Pgvector.Vector;
 
 namespace Domain.Entities;

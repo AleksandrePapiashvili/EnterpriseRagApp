@@ -1,8 +1,5 @@
-﻿using System;
-using System.IO;
+﻿using Application.Common.Interfaces;
 using System.Text;
-using System.Threading.Tasks;
-using Application.Common.Interfaces;
 using UglyToad.PdfPig;
 
 namespace Infrastructure.Services;

@@ -1,10 +1,7 @@
-﻿using System.Linq;
-using System.Text;
-using System.Threading;
-using System.Threading.Tasks;
-using Application.Common.Interfaces;
+﻿using Application.Common.Interfaces;
 using MediatR;
 using Microsoft.Extensions.AI;
+using System.Text;
 
 namespace Application.Documents.Queries;
 

@@ -1,11 +1,7 @@
-﻿using System;
-using Application.Documents.Commands;
+﻿using Application.Documents.Commands;
 using Application.Documents.Queries;
 using MediatR;
-using Microsoft.AspNetCore.Builder;
-using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
-using Microsoft.AspNetCore.Routing;
 
 namespace WebApi.Endpoints;
 

@@ -1,5 +1,4 @@
-﻿using System;
-using DbVector = Pgvector.Vector;
+﻿using DbVector = Pgvector.Vector;
 
 namespace Domain.Entities;
 
